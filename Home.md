@@ -1,0 +1,1 @@
+The introduction, cover, video , and the game are in the folder ScoreGame

@@ -24,6 +24,7 @@ It makes main method static without creating any object.
 
 
 
+
 6. What is a constructor? What does a “default constructor” look like?
 
 A constructor is a method to set values to object or it can be set default. It's usually has the same name as class name.
@@ -54,3 +55,5 @@ We use final with the variables,class but we use finally for the entire code.
 It has variable(s) to collect the same type of data.
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?
+The basic interfaces of JCF are list, queue, set, map, and Double-ended queue/deque interfaces.
+

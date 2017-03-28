@@ -5,6 +5,8 @@ It's called like that because it can run on any platforms that have JVM.
 
 2. What is the difference between JDK and JRE?
 
+JRE is where the Java application run, but JDK contained JRE and can use to compile, execute, and develop Java application.
+
 
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
 

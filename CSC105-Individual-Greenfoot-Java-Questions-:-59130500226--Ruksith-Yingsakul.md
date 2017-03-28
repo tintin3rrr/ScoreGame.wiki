@@ -29,7 +29,8 @@ It makes main method static without creating any object.
 
 A constructor is a method to set values to object or it can be set default. It's usually has the same name as class name.
 
-Default Constructor 
+Default Constructor :
+
 public Something(){
 
 }

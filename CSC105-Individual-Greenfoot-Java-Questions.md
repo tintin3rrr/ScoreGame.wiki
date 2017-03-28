@@ -11,13 +11,17 @@ JRE is where the Java application run, but JDK contained JRE and can use to comp
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”?
 
 The primitive data types in Java are byte, short, int, long, float, double, boolean,and char.
+Autoboxing is to convert the different primitive data type such as int and double to make it equivalent.
+Unboxing is like the re-do of Autoboxing.
 
 
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
-
+ 
+It makes main method static without creating any object.
 
 
 5. Why can’t you access “non-static variables” in the “static” context?
+
 
 
 6. What is a constructor? What does a “default constructor” look like?
@@ -30,6 +34,7 @@ public Something(){
 }
 
 7. What is the difference between String s1 = new String(“CSC105”); and String s2 = “CSC105”;?
+They are not the same because they came from different instances.
 
 
 8. What is the difference between the “==” operator and the “equals” method?
@@ -43,9 +48,9 @@ String can't change its value, but StringBuilder and StringBuffer can.
 The difference between StringBuilder and StringBuffer is synchronization. StringBuffer is synchronized, but StringBuilder is not. 
 
 10. What is the difference between the “final” keyword and the “finally” keyword?
-
+We use final with the variables,class but we use finally for the entire code.
 
 11. What are Java’s “enum” classes?
-
+It has variable(s) to collect the same type of data.
 
 12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?

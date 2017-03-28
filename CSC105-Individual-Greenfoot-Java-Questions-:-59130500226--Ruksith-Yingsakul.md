@@ -49,11 +49,14 @@ String can't change its value, but StringBuilder and StringBuffer can.
 The difference between StringBuilder and StringBuffer is synchronization. StringBuffer is synchronized, but StringBuilder is not. 
 
 **10. What is the difference between the “final” keyword and the “finally” keyword?**
+
 We use final with the variables,class but we use finally for the entire code.
 
 **11. What are Java’s “enum” classes?**
+
 It has variable(s) to collect the same type of data.
 
 **12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?**
+
 The basic interfaces of JCF are list, queue, set, map, and Double-ended queue/deque interfaces.
 

@@ -21,6 +21,8 @@ It makes main method static without creating any object.
 
 
 **5. Why can’t you access “non-static variables” in the “static” context?**
+ 
+Non-static variables are instance variables that available when we create an instance for the class, but static context is created when the class is loaded not during instance creation.
 
 
 
@@ -59,5 +61,5 @@ It has variable(s) to collect the same type of data.
 
 **12. What are the basic “Interfaces” of the Java Collections Framework (JCF)?**
 
-The basic interfaces of JCF are list, queue, set, map, and Double-ended queue/deque interfaces.
+The basic interfaces of JCF are Collection, List, Set, and Map
 
